@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360666498442",
+    "project_id": "railway-project-7d6fc",
+    "storage_bucket": "railway-project-7d6fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360666498442:android:15a69572c753cfff9af473",
+        "android_client_info": {
+          "package_name": "com.aadhrika.railwayproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgJdOME30kDzPSLNK79TFhr1J6O19bICM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
